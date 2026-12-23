@@ -77,6 +77,14 @@ nav a[aria-current="page"] {
 	padding: 72px 0 64px;
 }
 
+.home-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+	align-items: center;
+	gap: 32px;
+	max-width: none;
+}
+
 h1 {
 	max-width: 760px;
 	margin: 0;
@@ -103,17 +111,17 @@ h1 {
 	display: inline-block;
 	margin-top: 24px;
 	padding: 12px 20px;
-	border: 2px solid #b33a10;
+	border: 2px solid #263f56;
 	border-radius: 8px;
-	background: #b33a10;
+	background: #263f56;
 	color: #fff;
 	font-weight: 700;
 	text-decoration: none;
 }
 
 .button:hover {
-	border-color: #872b0d;
-	background: #872b0d;
+	border-color: #17212b;
+	background: #17212b;
 }
 
 section {
@@ -135,6 +143,14 @@ h2 {
 	color: #43515f;
 }
 
+.home-photo {
+	display: block;
+	width: min(100%, 340px);
+	height: auto;
+	justify-self: end;
+	border-radius: 8px;
+}
+
 .projects {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
@@ -154,6 +170,18 @@ h2 {
 	line-height: 1.35;
 }
 
+.project .project-status {
+	display: inline-block;
+	margin-top: 12px;
+	padding: 4px 8px;
+	border-left: 3px solid #647c6b;
+	border-radius: 4px;
+	background: #eef2ee;
+	color: #2f4534;
+	font-size: 14px;
+	font-weight: 650;
+}
+
 .project p {
 	margin: 12px 0 0;
 	color: #43515f;
@@ -170,12 +198,36 @@ h2 {
 }
 
 .skills {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 8px 24px;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+	gap: 16px;
 	margin: 0;
-	padding-left: 20px;
+	padding: 0;
 	color: #263643;
+	list-style: none;
+}
+
+.skills > li {
+	padding: 20px;
+	border: 1px solid #dce1df;
+	border-radius: 8px;
+	background: #fff;
+}
+
+.skills h3 {
+	margin: 0;
+	font-size: 19px;
+	line-height: 1.4;
+}
+
+.skills ul {
+	margin: 12px 0 0;
+	padding-left: 20px;
+	color: #43515f;
+}
+
+.skills ul li + li {
+	margin-top: 4px;
 }
 
 .experience-item + .experience-item {
@@ -225,6 +277,17 @@ footer p {
 
 	h2 {
 		font-size: 26px;
+	}
+}
+
+@media (max-width: 760px) {
+	.home-hero {
+		grid-template-columns: 1fr;
+		gap: 24px;
+	}
+
+	.home-photo {
+		justify-self: start;
 	}
 }
 
