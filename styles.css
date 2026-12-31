@@ -1,7 +1,8 @@
 :root {
 	font-family: "Segoe UI", Arial, sans-serif;
-	color: #17212b;
-	background: #f7f8f6;
+	color: #e7edf3;
+	background: #11171d;
+	color-scheme: dark;
 	font-synthesis: none;
 	text-rendering: optimizeLegibility;
 	-webkit-font-smoothing: antialiased;
@@ -18,15 +19,17 @@ html {
 body {
 	margin: 0;
 	line-height: 1.65;
+	background: #11171d;
+	color: #e7edf3;
 }
 
 a {
-	color: #263f56;
+	color: #91b9d8;
 	text-underline-offset: 3px;
 }
 
 a:focus-visible {
-	outline: 3px solid #b33a10;
+	outline: 3px solid #f2a65a;
 	outline-offset: 3px;
 }
 
@@ -41,11 +44,11 @@ header {
 	justify-content: space-between;
 	gap: 24px;
 	padding: 20px 0;
-	border-bottom: 1px solid #dce1df;
+	border-bottom: 1px solid #2b3742;
 }
 
 .brand {
-	color: #17212b;
+	color: #f1f5f8;
 	font-size: 18px;
 	font-weight: 700;
 	text-decoration: none;
@@ -58,7 +61,7 @@ nav {
 }
 
 nav a {
-	color: #43515f;
+	color: #abb7c3;
 	font-size: 15px;
 	text-decoration: none;
 }
@@ -68,7 +71,7 @@ nav a:hover {
 }
 
 nav a[aria-current="page"] {
-	color: #17212b;
+	color: #f1f5f8;
 	font-weight: 700;
 }
 
@@ -96,14 +99,14 @@ h1 {
 
 .role {
 	margin: 16px 0 0;
-	color: #43515f;
+	color: #abb7c3;
 	font-size: 20px;
 }
 
 .hero-summary {
 	max-width: 680px;
 	margin: 16px 0 0;
-	color: #43515f;
+	color: #abb7c3;
 	font-size: 17px;
 }
 
@@ -111,22 +114,22 @@ h1 {
 	display: inline-block;
 	margin-top: 24px;
 	padding: 12px 20px;
-	border: 2px solid #263f56;
+	border: 2px solid #91b9d8;
 	border-radius: 8px;
-	background: #263f56;
-	color: #fff;
+	background: #91b9d8;
+	color: #10161b;
 	font-weight: 700;
 	text-decoration: none;
 }
 
 .button:hover {
-	border-color: #17212b;
-	background: #17212b;
+	border-color: #b2cee5;
+	background: #b2cee5;
 }
 
 section {
 	padding: 48px 0;
-	border-top: 1px solid #dce1df;
+	border-top: 1px solid #2b3742;
 	scroll-margin-top: 16px;
 }
 
@@ -140,7 +143,7 @@ h2 {
 .section-intro {
 	max-width: 720px;
 	margin: 0;
-	color: #43515f;
+	color: #abb7c3;
 }
 
 .home-photo {
@@ -159,9 +162,9 @@ h2 {
 
 .project {
 	padding: 24px;
-	border: 1px solid #dce1df;
+	border: 1px solid #2b3742;
 	border-radius: 8px;
-	background: #fff;
+	background: #192129;
 }
 
 .project h3 {
@@ -174,17 +177,17 @@ h2 {
 	display: inline-block;
 	margin-top: 12px;
 	padding: 4px 8px;
-	border-left: 3px solid #647c6b;
+	border-left: 3px solid #84ad91;
 	border-radius: 4px;
-	background: #eef2ee;
-	color: #2f4534;
+	background: #24352d;
+	color: #bdd3c4;
 	font-size: 14px;
 	font-weight: 650;
 }
 
 .project p {
 	margin: 12px 0 0;
-	color: #43515f;
+	color: #abb7c3;
 }
 
 .project .project-tools {
@@ -203,15 +206,15 @@ h2 {
 	gap: 16px;
 	margin: 0;
 	padding: 0;
-	color: #263643;
+	color: #dce5ec;
 	list-style: none;
 }
 
 .skills > li {
 	padding: 20px;
-	border: 1px solid #dce1df;
+	border: 1px solid #2b3742;
 	border-radius: 8px;
-	background: #fff;
+	background: #192129;
 }
 
 .skills h3 {
@@ -223,7 +226,7 @@ h2 {
 .skills ul {
 	margin: 12px 0 0;
 	padding-left: 20px;
-	color: #43515f;
+	color: #abb7c3;
 }
 
 .skills ul li + li {
@@ -242,18 +245,22 @@ h2 {
 .experience-item p {
 	max-width: 720px;
 	margin: 8px 0 0;
-	color: #43515f;
+	color: #abb7c3;
 }
 
 footer {
 	padding: 24px 0 32px;
-	border-top: 1px solid #dce1df;
-	color: #43515f;
+	border-top: 1px solid #2b3742;
+	color: #abb7c3;
 	font-size: 14px;
 }
 
 footer p {
 	margin: 0;
+}
+
+.social-links {
+	margin-top: 8px;
 }
 
 @media (max-width: 600px) {
